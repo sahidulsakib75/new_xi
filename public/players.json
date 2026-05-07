@@ -1,0 +1,102 @@
+[
+  {
+    "player_image": "https://picsum.photos/id/1015/300/300",
+    "player_name": "Virat Kohli",
+    "player_country": "India",
+    "playing_role": "Batsman",
+    "rating": 96,
+    "batting_style": "Right-handed",
+    "bowling_style": "Right-arm medium",
+    "price": 3200000
+  },
+  {
+    "player_image": "https://picsum.photos/id/1027/300/300",
+    "player_name": "Jasprit Bumrah",
+    "player_country": "India",
+    "playing_role": "Bowler",
+    "rating": 95,
+    "batting_style": "Right-handed",
+    "bowling_style": "Right-arm fast",
+    "price": 2800000
+  },
+  {
+    "player_image": "https://picsum.photos/id/201/300/300",
+    "player_name": "Babar Azam",
+    "player_country": "Pakistan",
+    "playing_role": "Batsman",
+    "rating": 92,
+    "batting_style": "Right-handed",
+    "bowling_style": "None",
+    "price": 2500000
+  },
+  {
+    "player_image": "https://picsum.photos/id/64/300/300",
+    "player_name": "Ben Stokes",
+    "player_country": "England",
+    "playing_role": "All-rounder",
+    "rating": 90,
+    "batting_style": "Left-handed",
+    "bowling_style": "Right-arm fast-medium",
+    "price": 2600000
+  },
+  {
+    "player_image": "https://picsum.photos/id/1005/300/300",
+    "player_name": "Hardik Pandya",
+    "player_country": "India",
+    "playing_role": "All-rounder",
+    "rating": 88,
+    "batting_style": "Right-handed",
+    "bowling_style": "Right-arm medium-fast",
+    "price": 2200000
+  },
+  {
+    "player_image": "https://picsum.photos/id/133/300/300",
+    "player_name": "Rashid Khan",
+    "player_country": "Afghanistan",
+    "playing_role": "Bowler",
+    "rating": 94,
+    "batting_style": "Right-handed",
+    "bowling_style": "Right-arm leg-spin",
+    "price": 2400000
+  },
+  {
+    "player_image": "https://picsum.photos/id/201/300/300",
+    "player_name": "Rohit Sharma",
+    "player_country": "India",
+    "playing_role": "Batsman",
+    "rating": 89,
+    "batting_style": "Right-handed",
+    "bowling_style": "Right-arm off-spin",
+    "price": 2100000
+  },
+  {
+    "player_image": "https://picsum.photos/id/251/300/300",
+    "player_name": "Jos Buttler",
+    "player_country": "England",
+    "playing_role": "Wicket-keeper Batsman",
+    "rating": 91,
+    "batting_style": "Right-handed",
+    "bowling_style": "None",
+    "price": 2300000
+  },
+  {
+    "player_image": "https://picsum.photos/id/180/300/300",
+    "player_name": "Trent Boult",
+    "player_country": "New Zealand",
+    "playing_role": "Bowler",
+    "rating": 87,
+    "batting_style": "Right-handed",
+    "bowling_style": "Left-arm fast",
+    "price": 1800000
+  },
+  {
+    "player_image": "https://picsum.photos/id/316/300/300",
+    "player_name": "Suryakumar Yadav",
+    "player_country": "India",
+    "playing_role": "Batsman",
+    "rating": 93,
+    "batting_style": "Right-handed",
+    "bowling_style": "Right-arm off-spin",
+    "price": 2700000
+  }
+]
