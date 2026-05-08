@@ -1,16 +1,34 @@
-# React + Vite
+# My Dream XI Cricket Team
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Fantasy Cricket Web Application where users can build their **Dream Team** by selecting players, managing balance, and enjoying a smooth user experience.
+## dreamxireact.surge.sh
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📝 Project Description
+Dream XI Cricket is a responsive and interactive fantasy cricket platform. Users can browse available players, select their favorite players within a limited budget, view their selected team, and claim free credits. The project focuses on clean UI/UX with DaisyUI and smooth functionality.
 
-## React Compiler
+## 🛠 Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React.js** (Vite)
+- **Tailwind CSS**
+- **DaisyUI**
+- **React Toastify** (for notifications)
+- **JavaScript (ES6+)**
+- **JSON** for player data
 
-## Expanding the ESLint configuration
+## ✨ Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Player Selection System**
+   - Fetch all available players with detailed cards
+   - Add players to your team with budget checking
+   - Maximum 6 players can be selected
+
+2. **Real-time Balance Management**
+   - Starting balance with "Claim Free Credit" feature
+   - Balance automatically decreases when selecting players
+   - Prevents negative balance
+
+3. **Responsive & Interactive UI**
+   - Beautiful player cards
+   - Toggle between Available & Selected Players
+   - Mobile-friendly navigation
