@@ -1,6 +1,6 @@
 [
   {
-    "player_image": "https://picsum.photos/id/1015/300/300",
+    "player_image": "https://i.ibb.co.com/RkwBjBqZ/Virat-Kohli-India-celebrates-50th-century-Cricket-November-15-2023.webp",
     "player_name": "Virat Kohli",
     "player_country": "India",
     "playing_role": "Batsman",
@@ -10,17 +10,27 @@
     "price": 3200000
   },
   {
-    "player_image": "https://picsum.photos/id/1027/300/300",
-    "player_name": "Jasprit Bumrah",
-    "player_country": "India",
-    "playing_role": "Bowler",
+    "player_image": "https://i.ibb.co.com/F4qVvvFy/images.jpg",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
     "rating": 95,
-    "batting_style": "Right-handed",
-    "bowling_style": "Right-arm fast",
+    "batting_style": "Left-handed",
+    "bowling_style": "Right-arm off-spin",
     "price": 2800000
   },
+{
+    "player_image": "https://i.ibb.co.com/39FHT7Vn/jos-buttler-england-v-new-zealand-england-cricket-3313426.jpg",
+    "player_name": "Jos Buttler",
+    "player_country": "England",
+    "playing_role": "Wicket-keeper Batsman",
+    "rating": 91,
+    "batting_style": "Right-handed",
+    "bowling_style": "None",
+    "price": 2300000
+  },
   {
-    "player_image": "https://picsum.photos/id/201/300/300",
+    "player_image": "https://i.ibb.co.com/nNnLhxT3/264860-8631627-updates.webp",
     "player_name": "Babar Azam",
     "player_country": "Pakistan",
     "playing_role": "Batsman",
@@ -30,7 +40,7 @@
     "price": 2500000
   },
   {
-    "player_image": "https://picsum.photos/id/64/300/300",
+    "player_image": "https://i.ibb.co.com/20GTnFHL/icc-mens-cricket-world-cup-2023-captains.webp",
     "player_name": "Ben Stokes",
     "player_country": "England",
     "playing_role": "All-rounder",
@@ -40,7 +50,7 @@
     "price": 2600000
   },
   {
-    "player_image": "https://picsum.photos/id/1005/300/300",
+    "player_image": "https://i.ibb.co.com/20GTnFHL/icc-mens-cricket-world-cup-2023-captains.webp",
     "player_name": "Hardik Pandya",
     "player_country": "India",
     "playing_role": "All-rounder",
@@ -68,16 +78,6 @@
     "batting_style": "Right-handed",
     "bowling_style": "Right-arm off-spin",
     "price": 2100000
-  },
-  {
-    "player_image": "https://picsum.photos/id/251/300/300",
-    "player_name": "Jos Buttler",
-    "player_country": "England",
-    "playing_role": "Wicket-keeper Batsman",
-    "rating": 91,
-    "batting_style": "Right-handed",
-    "bowling_style": "None",
-    "price": 2300000
   },
   {
     "player_image": "https://picsum.photos/id/180/300/300",
